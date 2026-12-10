@@ -176,8 +176,8 @@ importers:
   .:
     dependencies:
       fairy-ring:
-        specifier: ^0.2.2
-        version: 0.2.2
+        specifier: ^0.2.6
+        version: 0.2.6
     devDependencies:
       '@vitest/browser-playwright':
         specifier: ^5.1.1
@@ -529,13 +529,16 @@ packages:
     resolution: {integrity: sha512-KfYbmpRm0VbLjEvVa9yGwCi9GI34xvi7A/HXYWQO65CSD2u3MczUJSuwXKFIxlGsgBQizV9q5J9NHj4VG0n+pA==}
     engines: {node: '>=12.0.0'}
 
-  fairy-ring@0.2.2:
-    resolution: {integrity: sha512-9RibKDvgCt4ZtneOQl0Jqz+w1JBDg5c1vpfhFd35tRdGug+p+LILC/QXYm6L3vssjzY9arFj5gEa+YA5oSjlXg==}
+  fairy-ring@0.2.6:
+    resolution: {integrity: sha512-CbIvQJifZeKouSMoI12wpe9c7rRWsXAd1z5HJFoP8qrvKcIiN4jb1IWoSTEzk2pAiMq+QWVQvBgsf+aP7u034Q==}
     peerDependencies:
+      '@solidjs/web': ^2.0.0
       react: ^19.0.0
       solid-js: ^2.0.0
       vue: ^3.5.0
     peerDependenciesMeta:
+      '@solidjs/web':
+        optional: true
       react:
         optional: true
       solid-js:
@@ -1108,7 +1111,7 @@ snapshots:
 
   expect-type@1.4.0: {}
 
-  fairy-ring@0.2.2:
+  fairy-ring@0.2.6:
     dependencies:
       '@lit/task': 1.0.3
       lit: 3.3.3
