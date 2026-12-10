@@ -14,5 +14,4 @@ scope = "host"
 [[sites]]
 url = "https://multi-chess.com/"
 scope = "host"
-# sends x-frame-options: DENY, so the homepage frame shows an "open in new tab" link instead
 embed = false
